@@ -7,6 +7,6 @@ pillow==11.1.0
 pytz==2024.2
 RapidFuzz==3.12.2
 schedule==1.2.2
-soupsieve==2.6
+soupsieve==2.9
 sqlparse==0.5.3
 typing_extensions==4.12.2
